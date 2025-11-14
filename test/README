@@ -1,0 +1,5 @@
+This file provides information about the test directory and its purpose.
+
+The test directory contains unit tests and integration tests for the autoklicker project. It is designed to ensure the functionality and reliability of the Bluetooth mouse simulation, button handling, and display management components. Each test file corresponds to a specific module in the project, allowing for isolated testing of individual functionalities. 
+
+To run the tests, use the appropriate testing framework and follow the instructions provided in the main README.md file.

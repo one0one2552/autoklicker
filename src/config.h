@@ -1,0 +1,9 @@
+#define MAX_CLICKS_PER_SECOND 300
+#define MIN_CLICKS_PER_SECOND 0
+#define CLICK_STEP 30
+#define DISPLAY_UPDATE_INTERVAL 100 // milliseconds
+
+// Display settings
+#define DISPLAY_WIDTH 128
+#define DISPLAY_HEIGHT 64
+#define DISPLAY_I2C_ADDRESS 0x3C
